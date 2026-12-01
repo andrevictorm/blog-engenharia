@@ -105,6 +105,12 @@ def i_assina(d):
     d.line([(x * S, y * S) for x, y in [(470, 330), (500, 295), (520, 340), (545, 290), (575, 335), (620, 310)]], fill=BLUE, width=7 * S, joint="curve")
     poly(d, [(700, 190), (730, 175), (800, 330), (770, 345)], fill=GOLD); poly(d, [(770, 345), (800, 330), (770, 395)], fill=WHITE)
 
+def i_nr28(d):
+    i_doc(d, 440, 100, 230, 300)
+    for k in range(3): ln(d, (470, 190 + k * 42, 640, 190 + k * 42), 10, (178, 192, 212))
+    poly(d, [(700, 250), (790, 410), (610, 410)], fill=GOLD)
+    ln(d, (700, 300, 700, 365), 14, NAVY); el(d, (690, 378, 710, 398), fill=NAVY)
+
 CAPAS = {
  "aep": (i_aep, "AEP e a NR-17", "ERGONOMIA · MITO X VERDADE"),
  "insal-peri": (i_insperi, "Insalubridade + periculosidade", "DÁ PARA RECEBER OS DOIS?"),
@@ -118,6 +124,7 @@ CAPAS = {
  "nr35": (i_nr35, "Trabalho em altura", "NR-35 · O CURSO PODE SER ONLINE?"),
  "pgr": (i_pgr, "Teste rápido do PGR", "NR-1 · SUA EMPRESA PASSARIA?"),
  "insal-obrig": (i_insobrig, "Laudo de insalubridade", "É OBRIGATÓRIO? O QUE DIZ A CLT"),
+ "nr28": (i_nr28, "Fiscalização e multas", "NR-28 · TABELA DE INFRAÇÕES ATUALIZADA"),
  "quem-assina": (i_assina, "Quem pode assinar o PGR?", "O QUE DIZ O MINISTÉRIO DO TRABALHO"),
 }
 ICONS = {k: v[0] for k, v in CAPAS.items()}
