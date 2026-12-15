@@ -11,6 +11,8 @@ Dono da conta: André Victor, Engenheiro de Segurança do Trabalho (CREA-RJ 2014
 6. Não aceite termos, crie contas ou envie mensagens em nome do André sem pedir.
 7. Não invente conteúdo técnico. Se mudar algo, só com fonte oficial (gov.br/MTE, ABNT, Confea) e com o OK dele.
 
+Para criar posts novos, leia também `LINHA-EDITORIAL.md` (assuntos, regra de fonte oficial, formato e identidade visual).
+
 ## Onde está tudo
 Repositório: andrevictorm/blog-engenharia, branch main, pasta `posts-v4/`.
 - `FILA.md`: ordem de publicação e status de cada post (marque "publicado" + data + ID da mídia depois de cada um).
