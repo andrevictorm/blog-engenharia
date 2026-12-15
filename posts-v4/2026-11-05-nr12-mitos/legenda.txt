@@ -3,7 +3,7 @@ Máquina antiga não precisa de proteção? Esse mito coloca a mão do operador 
 4 mitos comuns sobre segurança em máquinas (NR-12):
 
 1) "Tirei a proteção porque atrapalhava." Proteção removida ou burlada é um dos erros mais graves. Se atrapalha, o problema é o projeto.
-2) "Parada de emergência é só enfeite." O botão precisa estar acessível, funcionar de fato e ser testado.
+2) "Parada de emergência é só enfeite." Nas máquinas em que a norma exige, o botão precisa estar acessível, funcionar de fato e ser testado. (Alguns anexos da NR-12 dispensam o botão em máquinas específicas; confira o caso.)
 3) "Pra limpar, é só desligar rapidinho." Manutenção e limpeza pedem procedimento, com bloqueio de energia e etiquetagem. Máquina que religa por engano machuca.
 4) "Treinamento é só assinatura na lista." O operador precisa conhecer os riscos da máquina e saber o que fazer.
 
