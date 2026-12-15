@@ -23,5 +23,5 @@ Regra: só publicar com o OK do André; ele apaga o post antigo à mão antes de
 Atenção:
 - Legendas atualizadas em 15/12 com fonte oficial: andaime (Portaria MTE 836/2026, DOU 15/05/2026, altera a NR-18), NR-12 (ressalva sobre anexos que dispensam parada de emergência) e checklist do laudo (ART: Lei 6.496/1977 e Confea).
 - NR-12 e checklist do laudo: conferidos em 15/12 em fontes oficiais (gov.br/Confea), mas não linha a linha na norma.
-- André decidiu em 15/12: manter as legendas novas (750 a 1.165 caracteres). "Orçamento em até 24 horas úteis" fica fora dos slides, salvo se ele confirmar que cumpre o prazo.
+- André decidiu em 15/12: manter as legendas novas. Em vez de "orçamento em até 24 horas úteis", as legendas dizem "Faça seu orçamento agora" (slides ficam como estão; trocar o texto dos slides gasta crédito do Orshot).
 - Ordem dos fixados: publicar por último os 3 fixados, na ordem 3, 2, 1, para que o 1 fique no topo (conferir no app antes).
