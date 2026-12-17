@@ -1,0 +1,17 @@
+Trecho do tema do Blogger (variavel IMG do carrossel de artigos) ANTES da alteracao de 16/12/2026.
+Para desfazer: volte estes valores no tema (Tema > Editar HTML).
+'aqui-nao-mudou': diagrama-de-ishikawa, sbm-offshore, iso-27701, analise-swot, ferramenta-scrum, pmbok, lgpd, como-evitar-o-covid, adicional-de, assistente-tecnico, acidente-no-trajeto, uma-pericia-e-como (nao foram alterados)
+'mito-x-verdade-aep' -> blog/capa-aep.jpg
+'insalubridade-periculosidade' -> blog/capa-insal-peri.jpg
+'acessibilidade-4-erros' -> blog/capa-acess-erros.jpg
+'mito-x-verdade-4-mitos' -> blog/capa-nr12.jpg
+'queda-de-andaime' -> blog/capa-nr18.jpg
+'nova-nr-10' -> blog/capa-nr10.jpg
+'nr-3-embargo' -> blog/capa-nr3.jpg
+'vai-contratar-um-laudo' -> blog/capa-laudo5.jpg
+'quiz-de-acessibilidade' -> blog/capa-rampa.jpg
+'nr-35-o-treinamento' -> blog/capa-nr35.jpg
+'teste-rapido-o-pgr' -> blog/capa-pgr.jpg
+'laudo-de-insalubridade-e-obrigatorio' -> blog/capa-insal-obrig.jpg
+'quem-pode-assinar-o-pgr' -> blog/capa-quem-assina.jpg
+(base: https://raw.githubusercontent.com/andrevictorm/blog-engenharia/main/)
