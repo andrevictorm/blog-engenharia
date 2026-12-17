@@ -1,6 +1,8 @@
-# Fila de publicação (preparada em 15/12/2026) — NADA PUBLICADO
+# Fila de publicação (preparada em 15/12/2026; atualizada em 16/12/2026)
 
-Cada pasta tem: slide_N.jpg, legenda.txt e post.json (links públicos + legenda, no formato de rotina/publish_carousel.py).
+STATUS: o MUSE publicou os 3 fixados novos em 15/12 (segundo o André); marcar aqui cada post publicado com data e ID. Esta é a única fila; vale a tabela abaixo.
+
+Slides renderizados no Orshot (modelo mestre 54610; andaime 54585), 1080x1350 JPEG, no estilo aprovado pelo André. Cada pasta tem: slide_N.jpg, legenda.txt e post.json (links públicos + legenda, no formato de rotina/publish_carousel.py).
 Regra: só publicar com o OK do André; ele apaga o post antigo à mão antes de cada novo. 1 por dia.
 
 | # | Pasta | Substitui o post antigo de | Status |
@@ -25,3 +27,5 @@ Atenção:
 - NR-12 e checklist do laudo: conferidos em 15/12 em fontes oficiais (gov.br/Confea), mas não linha a linha na norma.
 - André decidiu em 15/12: manter as legendas novas. Em vez de "orçamento em até 24 horas úteis", as legendas dizem "Faça seu orçamento agora" (slides ficam como estão; trocar o texto dos slides gasta crédito do Orshot).
 - Ordem dos fixados: publicar por último os 3 fixados, na ordem 3, 2, 1, para que o 1 fique no topo (conferir no app antes).
+
+Obs.: a NR-28 foi publicada em 30/11 com o visual antigo (só texto); a pasta 2026-11-30-nr28-anexo-ii é a versão refeita. A legenda de cada post está em legenda.txt (não há outra cópia).

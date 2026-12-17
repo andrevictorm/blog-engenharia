@@ -29,8 +29,8 @@ Repositório: andrevictorm/blog-engenharia, branch main, pasta `posts-v4/`.
 6. Avise o André com o resultado (publicado / erro) em 1 ou 2 frases.
 Se der erro, NÃO tente de novo mais de uma vez (evita post duplicado). Confira primeiro no perfil se o post saiu; avise o André.
 
-## Ordem (resumo; vale a tabela do FILA.md)
-Fixados 1, 2 e 3 (o André fixa no app, a API não fixa), depois: NR-35, NR-10, NR-28, PGR, NR-3, insalubridade x periculosidade, AEP (NR-17), checklist do laudo, NR-12, acessibilidade, andaime (NR-18).
+## Ordem
+Vale a tabela do `FILA.md` (única fonte; não repetir aqui).
 
 ## Atenção
 - As tarefas antigas de publicação ("Instagram manhã" e "Instagram tarde") estão pausadas. Em 30/11 uma delas publicou um post mesmo assim. Confirme com o André que continuam pausadas, para não sair post duplicado.

@@ -1,3 +1,5 @@
+> ROTINA ANTIGA (pausada desde 09/11/2026). Para os posts atuais, veja posts-v4/INSTRUCOES-PUBLICACAO.md e posts-v4/LINHA-EDITORIAL.md.
+
 # Rotina diária de Instagram — @engperitoandre
 
 Perfil: Eng. André Victor Moreira Costa (Engenheiro de Produção e de Segurança do Trabalho, perícias/laudos, CREA-RJ 2014128139), Rio de Janeiro.

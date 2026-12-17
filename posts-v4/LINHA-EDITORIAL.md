@@ -18,7 +18,7 @@ Não repita tema dos últimos 30 posts. Já publicados (dez/2026): PGR (riscos p
 - Carrossel de 5 a 7 slides, 1080x1350, JPEG.
 - Slide 1: gancho forte (pergunta ou afirmação que chama atenção) com foto. Meio: quiz, mito x verdade, checklist, erro comum ou caso. Último slide: chamada para o WhatsApp (botão verde + 21 99419-2878).
 - Legenda: primeira linha é o gancho; texto de 800 a 1.250 caracteres; 1 pergunta para comentário ("Qual item você já viu faltar? Comente e salve."); chamada final "Faça seu orçamento agora: WhatsApp 21 99419-2878 (link na bio)."; 5 hashtags no final (sempre #SegurancaDoTrabalho ou #EngenhariaDeSeguranca e #RioDeJaneiro quando fizer sentido).
-- Imagens: fotos de banco de imagem com licença livre ou arte criada por você. Não use foto de pessoa real identificável, logotipo, marca, placa ou nome de empresa. Foto do André só se ele enviar. Não copie arte, personagem nem imagem de outra pessoa.
+- Imagens: fotos de banco de imagem com licença livre ou arte criada por você. Mostre diversidade: inclua pessoas negras em boa parte das fotos (pedido do André em 16/12/2026). Não use foto de pessoa real identificável, logotipo, marca, placa ou nome de empresa. Foto do André só se ele enviar. Não copie arte, personagem nem imagem de outra pessoa.
 
 ## Identidade visual (siga os posts de `posts-v4/` como modelo)
 - Cores: azul-marinho (10,33,71) indo para verde-azulado (14,78,92); dourado (224,165,38); branco. Foto de capa em tom azul-marinho.
